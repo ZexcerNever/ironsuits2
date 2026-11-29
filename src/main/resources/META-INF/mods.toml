@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ironmod"
+version="1.1.0"
+displayName="Iron Suits"
+description='''6 костюмов Железного человека: полёт, репульсоры, HUD и уникальные способности.'''
+
+[[dependencies.ironmod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ironmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
